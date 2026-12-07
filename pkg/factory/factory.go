@@ -132,6 +132,7 @@ func CreateAgentProvider(
 	livenessAgent := healthcheck.NewAgent(healthcheck.NewPiStep(runner))
 	return agentlib.NewAgentProvider(ServiceName, map[agentlib.TaskType]*agentlib.Agent{
 		agentlib.TaskTypeLLM:         domainAgent,
+		agentlib.TaskTypePi:          domainAgent,
 		agentlib.TaskTypeHealthcheck: livenessAgent,
 		agentlib.TaskTypeOAuthProbe:  livenessAgent,
 	})
