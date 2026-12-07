@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- feat: register `agentlib.TaskTypePi` (`"pi"`) in `CreateAgentProvider`'s dispatch table, mapping it to the domain agent. Without this entry a `task_type: pi` record routed to `pi-headless` fails at dispatch with `select agent for task_type`. The accepted-types error message now lists `pi`. Requires `github.com/bborbe/agent` v0.151.0 (the `TaskTypePi` constant). Change set: `pkg/factory/factory.go`, `pkg/factory/factory_test.go`, `go.mod`, `go.sum`, `CHANGELOG.md`. Task: e3f8e09d-6502-4943-a222-86871e6bc1a2
+
 ## v0.9.12
 
 - chore: update github.com/bborbe/agent to v0.150.0, github.com/bborbe/cqrs to v0.6.19, github.com/bborbe/kafka to v1.30.5, github.com/bborbe/vault-cli to v0.203.1, github.com/onsi/ginkgo/v2 to v2.35.0

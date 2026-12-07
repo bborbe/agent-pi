@@ -36,6 +36,14 @@ var _ = Describe("CreateAgentProvider", func() {
 		Expect(agent).NotTo(BeNil())
 	})
 
+	It("Get returns the domain agent for TaskTypePi", func() {
+		// The pi runtime's own task type; without this entry a `task_type: pi` record
+		// routed to pi-headless fails at dispatch with "select agent for task_type".
+		agent, err := provider.Get(ctx, agentlib.TaskTypePi)
+		Expect(err).To(BeNil())
+		Expect(agent).NotTo(BeNil())
+	})
+
 	It("Get returns the liveness agent for TaskTypeHealthcheck", func() {
 		agent, err := provider.Get(ctx, agentlib.TaskTypeHealthcheck)
 		Expect(err).To(BeNil())
@@ -74,7 +82,7 @@ var _ = Describe("CreateAgentProvider", func() {
 		})
 
 		It("error message contains the sorted accepted-types list", func() {
-			Expect(err.Error()).To(ContainSubstring("[healthcheck llm oauth-probe]"))
+			Expect(err.Error()).To(ContainSubstring("[healthcheck llm oauth-probe pi]"))
 		})
 	})
 })

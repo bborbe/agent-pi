@@ -2,12 +2,10 @@ module github.com/bborbe/agent-pi
 
 go 1.27.4
 
-replace (
-	github.com/bborbe/log => github.com/bborbe/log v1.7.10
-)
+replace github.com/bborbe/log => github.com/bborbe/log v1.7.10
 
 require (
-	github.com/bborbe/agent v0.150.0
+	github.com/bborbe/agent v0.151.0
 	github.com/bborbe/cqrs v0.6.19
 	github.com/bborbe/errors v1.7.1
 	github.com/bborbe/kafka v1.30.5
