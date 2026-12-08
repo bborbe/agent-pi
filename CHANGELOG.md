@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update Go to 1.27.5 and github.com/bborbe/errors to v1.7.2, github.com/bborbe/sentry to v1.11.2, github.com/bborbe/service to v1.12.3, github.com/bborbe/time to v1.27.31, github.com/bborbe/vault-cli to v0.208.0, github.com/onsi/ginkgo/v2 to v2.36.0, github.com/onsi/gomega to v1.45.0
+
 ## v0.10.0
 
 - feat: register `agentlib.TaskTypePi` (`"pi"`) in `CreateAgentProvider`'s dispatch table, mapping it to the domain agent. Without this entry a `task_type: pi` record routed to `pi-headless` fails at dispatch with `select agent for task_type`. The accepted-types error message now lists `pi`. Requires `github.com/bborbe/agent` v0.151.0 (the `TaskTypePi` constant). Change set: `pkg/factory/factory.go`, `pkg/factory/factory_test.go`, `go.mod`, `go.sum`, `CHANGELOG.md`. Task: e3f8e09d-6502-4943-a222-86871e6bc1a2
