@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- docs: use the new agent-pi checkout path in the README
+
 ## v0.10.2
 
 - chore: update github.com/bborbe/cqrs to v0.6.20, github.com/bborbe/errors to v1.7.3, github.com/bborbe/kafka to v1.30.6, github.com/bborbe/sentry to v1.11.3, github.com/bborbe/service to v1.12.4, github.com/bborbe/time to v1.27.32, github.com/bborbe/vault-cli to v0.214.0
