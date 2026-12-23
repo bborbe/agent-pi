@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## v0.10.3
 
 - docs: use the new agent-pi checkout path in the README
 
