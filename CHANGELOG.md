@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## v0.10.3
 
 - docs: use the new agent-pi checkout path in the README
+- fix: derive the `hack/build-job.yaml` `vendor` init container's Go image from the built ref's `go.mod` `go` directive in `hack/build-cluster.sh` (`golang:<directive>`), so a Go bump no longer leaves the build job behind
 
 ## v0.10.2
 
