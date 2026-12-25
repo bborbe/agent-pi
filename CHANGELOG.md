@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## Unreleased
+## v0.11.0
 
 - refactor: switch vault domain types from github.com/bborbe/vault-cli/pkg/domain (v0.214.0) to github.com/bborbe/vault/pkg/domain (v0.7.0) and bump github.com/bborbe/agent to v0.159.1
 
